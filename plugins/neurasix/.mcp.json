@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "neurasix": {
+      "type": "http",
+      "url": "https://agno-neurasix.trilolabs.com/mcp"
+    }
+  }
+}

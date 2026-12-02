@@ -1,0 +1,11 @@
+{
+  "name": "neurasix",
+  "displayName": "Neurasix",
+  "version": "1.0.0",
+  "description": "Regulatory and accounting research grounded in the Neurasix knowledge base: banking, IFRS and accounting standards, tax, insurance, capital markets, commercial and labour law across multiple jurisdictions, with numbered source citations.",
+  "author": { "name": "Neurasix AI Pvt. Ltd.", "url": "https://neurasix.ai" },
+  "homepage": "https://neurasix.ai",
+  "license": "Proprietary",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://neurasix.ai/privacy-policy/"
+}

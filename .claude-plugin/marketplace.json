@@ -1,0 +1,13 @@
+{
+  "name": "neurasix",
+  "owner": { "name": "Neurasix AI Pvt. Ltd.", "url": "https://neurasix.ai" },
+  "metadata": { "description": "Neurasix regulatory and accounting research plugins for Claude." },
+  "plugins": [
+    {
+      "name": "neurasix",
+      "source": "./plugins/neurasix",
+      "description": "Regulatory and accounting research grounded in the Neurasix knowledge base, with numbered source citations.",
+      "homepage": "https://neurasix.ai"
+    }
+  ]
+}
